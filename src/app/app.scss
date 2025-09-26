@@ -1,0 +1,40 @@
+.principal {
+    display: flex;
+    height: 100vh;
+   
+
+}
+
+.left{
+
+    
+    width: 20%;
+    max-width: 100vh;
+
+    // height: 20%;
+    // width: 100%;
+    
+}
+
+.right {
+    
+    width: 80%;
+    //background-color: red;
+    //display: flex;
+    //flex-direction: column;
+    
+
+    /*
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: red;
+    */
+}
+
+* { 
+
+    background-color: #e2e8f0;
+
+}

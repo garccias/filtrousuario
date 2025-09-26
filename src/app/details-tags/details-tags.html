@@ -1,0 +1,26 @@
+<h1 class="titleTag"> Cadastro de Tags</h1>
+
+
+<div class="card-container">
+  <p-button (click)="showDialog()" label="Tag"></p-button>
+
+  <p-dialog header="Cadastrar Tag" [modal]="true" [(visible)]="visible" [style]="{ width: '600px' }">
+    <span class="dialog-subtitle">Adicione aqui a sua nova tag.</span>
+
+    <div class="form-row">
+      <label for="username" class="form-label">Nome da Tag</label>
+      <input pInputText id="tag" class="form-input" autocomplete="off" />
+    </div>
+
+    <div class="form-row">
+      <label for="email" class="form-label">ID</label>
+      <input pInputText id="email" class="form-input" autocomplete="off" />
+    </div>
+
+    <div class="form-actions">
+      <p-button label="Cancel" severity="secondary" (click)="visible = false"></p-button>
+      <p-button label="Save" (click)="visible = false"></p-button>
+    </div>
+  </p-dialog>
+</div>
+

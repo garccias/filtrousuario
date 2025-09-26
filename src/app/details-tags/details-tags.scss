@@ -1,0 +1,56 @@
+
+
+* {
+
+  margin: 20px;
+}
+
+
+
+.titleTag {
+  font-size: 35px;
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  background-color: #10b981;
+  padding: 20px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.dialog-subtitle {
+  color: #6c757d;
+  display: block;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  font-weight: 600;
+  width: 6rem; /* equivalente a w-24 do Tailwind */
+  background-color: rgb(7, 124, 32);
+  color: white;
+}
+
+.form-input {
+  flex: 1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
